@@ -1,0 +1,56 @@
+[
+    {
+        "id": "dori-tools-main",
+        "name": "Dori Tools",
+        "version": "2.5.0",
+        "size": "25.4 MB",
+        "icon": "📱",
+        "description": "Ứng dụng chính của Dori Tools với đầy đủ tính năng quản lý modules, tools, và utilities cho developers.",
+        "downloadUrl": "https://github.com/YOUR_USERNAME/dori-tools/releases/download/v2.5.0/dori-tools.apk"
+    },
+    {
+        "id": "dori-dev-assistant",
+        "name": "Dori Dev Assistant",
+        "version": "1.8.3",
+        "size": "18.2 MB",
+        "icon": "💻",
+        "description": "Trợ lý lập trình thông minh với code snippets, documentation, và debugging tools ngay trên điện thoại.",
+        "downloadUrl": "https://github.com/YOUR_USERNAME/dori-dev-assistant/releases/download/v1.8.3/dori-dev-assistant.apk"
+    },
+    {
+        "id": "dori-api-tester",
+        "name": "Dori API Tester",
+        "version": "3.1.2",
+        "size": "12.8 MB",
+        "icon": "🔌",
+        "description": "Công cụ test API mạnh mẽ với support cho REST, GraphQL, WebSocket và nhiều protocols khác.",
+        "downloadUrl": "https://github.com/YOUR_USERNAME/dori-api-tester/releases/download/v3.1.2/dori-api-tester.apk"
+    },
+    {
+        "id": "dori-code-editor",
+        "name": "Dori Code Editor",
+        "version": "4.0.1",
+        "size": "32.1 MB",
+        "icon": "✏️",
+        "description": "Trình soạn thảo code chuyên nghiệp với syntax highlighting, auto-complete, và git integration.",
+        "downloadUrl": "https://github.com/YOUR_USERNAME/dori-code-editor/releases/download/v4.0.1/dori-code-editor.apk"
+    },
+    {
+        "id": "dori-network-analyzer",
+        "name": "Dori Network Analyzer",
+        "version": "2.3.0",
+        "size": "15.6 MB",
+        "icon": "📡",
+        "description": "Phân tích network requests, monitor bandwidth, và debug các vấn đề về kết nối mạng.",
+        "downloadUrl": "https://github.com/YOUR_USERNAME/dori-network-analyzer/releases/download/v2.3.0/dori-network-analyzer.apk"
+    },
+    {
+        "id": "dori-ui-inspector",
+        "name": "Dori UI Inspector",
+        "version": "1.5.4",
+        "size": "9.7 MB",
+        "icon": "🎨",
+        "description": "Inspect và debug UI của ứng dụng Android, xem layouts, colors, và dimensions một cách trực quan.",
+        "downloadUrl": "https://github.com/YOUR_USERNAME/dori-ui-inspector/releases/download/v1.5.4/dori-ui-inspector.apk"
+    }
+]

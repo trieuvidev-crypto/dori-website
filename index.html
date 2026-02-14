@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dori Tools & Modules - Công cụ và modules chuyên nghiệp">
+    <title>Dori Tools & Modules</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Mono:wght@400;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Welcome Popup -->
+    <div id="welcomePopup" class="popup-overlay">
+        <div class="popup-content">
+            <div class="popup-icon">🚀</div>
+            <h2>Chào mừng đến với Dori Developer</h2>
+            <p>Nền tảng tools và modules chuyên nghiệp</p>
+            <button class="popup-btn" onclick="closeWelcomePopup()">Bắt đầu</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Đang tải...</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">DORI</span>
+                <span class="logo-dot">.</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Trang chủ</a></li>
+                <li><a href="#modules" class="nav-link">Modules</a></li>
+                <li><a href="#apk" class="nav-link">APK Download</a></li>
+                <li><a href="#guide" class="nav-link">Hướng dẫn</a></li>
+                <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <div class="hero-badge">✨ Welcome to the future</div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Dori Tools</span>
+                <br>& Modules
+            </h1>
+            <p class="hero-subtitle">
+                Nền tảng cung cấp công cụ và modules chuyên nghiệp, 
+                giúp bạn phát triển ứng dụng nhanh chóng và hiệu quả
+            </p>
+            <div class="hero-buttons">
+                <a href="#modules" class="btn btn-primary">
+                    <span>Xem Modules</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#apk" class="btn btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 3V13M10 13L6 9M10 13L14 9M3 17H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Tải APK</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Modules</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Downloads</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+            <div class="floating-card card-1"></div>
+            <div class="floating-card card-2"></div>
+            <div class="floating-card card-3"></div>
+        </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section id="modules" class="section modules-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">
+                    <span class="gradient-text">Modules</span> Collection
+                </h2>
+                <p class="section-subtitle">
+                    Bộ sưu tập modules chất lượng cao, dễ dàng tích hợp
+                </p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container" data-aos="fade-up" data-aos-delay="100">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12.5 12.5L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <input 
+                    type="text" 
+                    id="moduleSearch" 
+                    class="search-input" 
+                    placeholder="Tìm kiếm module..."
+                >
+            </div>
+
+            <!-- Modules Grid -->
+            <div id="modulesGrid" class="modules-grid">
+                <!-- Skeleton Loading -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APK Download Section -->
+    <section id="apk" class="section apk-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">
+                    <span class="gradient-text">APK</span> Downloads
+                </h2>
+                <p class="section-subtitle">
+                    Tải xuống các ứng dụng Android chính thức từ Dori
+                </p>
+            </div>
+
+            <!-- APK Grid -->
+            <div id="apkGrid" class="apk-grid">
+                <!-- Skeleton Loading -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide Section -->
+    <section id="guide" class="section guide-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">
+                    <span class="gradient-text">Hướng dẫn</span> Sử dụng
+                </h2>
+                <p class="section-subtitle">
+                    Câu hỏi thường gặp và hướng dẫn chi tiết
+                </p>
+            </div>
+
+            <div class="faq-container" data-aos="fade-up" data-aos-delay="100">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Cách cài đặt APK trên Android</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <ol>
+                            <li>Tải file APK về máy</li>
+                            <li>Vào <strong>Cài đặt</strong> → <strong>Bảo mật</strong></li>
+                            <li>Bật <strong>Nguồn không xác định</strong> (Unknown Sources)</li>
+                            <li>Mở file APK vừa tải và nhấn <strong>Cài đặt</strong></li>
+                            <li>Chờ quá trình cài đặt hoàn tất</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Cách bật Unknown Sources trên các phiên bản Android</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <h4>Android 8.0 trở lên:</h4>
+                        <p>Cài đặt → Ứng dụng → Trình quản lý ứng dụng → Chọn trình duyệt hoặc file manager → Cài đặt từ nguồn này</p>
+                        
+                        <h4>Android 7.0 và thấp hơn:</h4>
+                        <p>Cài đặt → Bảo mật → Nguồn không xác định → Bật</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Cách copy và sử dụng modules</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <ol>
+                            <li>Tìm module bạn cần trong mục <strong>Modules</strong></li>
+                            <li>Nhấn nút <strong>Copy Code</strong> để copy mã</li>
+                            <li>Hoặc nhấn <strong>Download File</strong> để tải file</li>
+                            <li>Paste code vào project của bạn</li>
+                            <li>Import và sử dụng theo hướng dẫn</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Lỗi thường gặp và cách khắc phục</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <h4>Lỗi: "App not installed"</h4>
+                        <p>Xóa phiên bản cũ trước khi cài đặt phiên bản mới</p>
+                        
+                        <h4>Lỗi: "Parse error"</h4>
+                        <p>File APK bị hỏng, tải lại file mới</p>
+                        
+                        <h4>Lỗi: "Installation blocked"</h4>
+                        <p>Bật Unknown Sources cho trình duyệt hoặc file manager</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-card" data-aos="fade-up">
+                <h2>Liên hệ với chúng tôi</h2>
+                <p>Có câu hỏi hoặc cần hỗ trợ? Chúng tôi luôn sẵn sàng giúp đỡ!</p>
+                <div class="contact-links">
+                    <a href="mailto:contact@dori.dev" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>contact@dori.dev</span>
+                    </a>
+                    <a href="https://github.com/dori-tools" class="contact-link" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://t.me/doritools" class="contact-link" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+                        </svg>
+                        <span>Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">DORI</span>
+                        <span class="logo-dot">.</span>
+                    </div>
+                    <p>Nền tảng tools và modules chuyên nghiệp</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Sản phẩm</h4>
+                        <ul>
+                            <li><a href="#modules">Modules</a></li>
+                            <li><a href="#apk">APK Download</a></li>
+                            <li><a href="#guide">Hướng dẫn</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Liên kết</h4>
+                        <ul>
+                            <li><a href="https://github.com/dori-tools" target="_blank">GitHub</a></li>
+                            <li><a href="https://t.me/doritools" target="_blank">Telegram</a></li>
+                            <li><a href="mailto:contact@dori.dev">Email</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dori Tools. All rights reserved.</p>
+                <p class="footer-version">v1.0.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" title="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
